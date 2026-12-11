@@ -1,0 +1,2 @@
+id,experiment_id,group_id,batch_id,recipe_id,repeat_type,reactor,regime,clock_origin,ni_fraction,mn_fraction,co_fraction,seed_mass_kg,seed_psd_id,source_id,locator,role
+SYN-01,SYN,nominal,batch-01,synthetic-fed-batch,independent,stirred_tank,fed_batch,feed_start,0.8,0.1,0.1,0,,design,manufactured input record,forcing

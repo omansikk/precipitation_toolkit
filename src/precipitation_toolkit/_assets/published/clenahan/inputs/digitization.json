@@ -1,0 +1,616 @@
+{
+  "terminal_psd": [
+    {
+      "run": "10.4_0.3",
+      "axes_plot_coordinates": [
+        234.78,
+        2753.73,
+        1125.9,
+        3887.96
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.4_0.6",
+      "axes_plot_coordinates": [
+        1359.93,
+        2753.73,
+        2251.05,
+        3887.96
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.4_0.9",
+      "axes_plot_coordinates": [
+        2485.07,
+        2753.73,
+        3376.17,
+        3887.96
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.4_1.2",
+      "axes_plot_coordinates": [
+        3610.22,
+        2753.73,
+        4501.33,
+        3887.96
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.4_1.5",
+      "axes_plot_coordinates": [
+        4736.1,
+        2753.73,
+        5627.22,
+        3887.96
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.7_0.3",
+      "axes_plot_coordinates": [
+        228.78,
+        1457.48,
+        1119.9,
+        2591.71
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.7_0.6",
+      "axes_plot_coordinates": [
+        1359.93,
+        1457.48,
+        2251.05,
+        2591.71
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.7_0.9",
+      "axes_plot_coordinates": [
+        2485.07,
+        1457.48,
+        3376.17,
+        2591.71
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.7_1.2",
+      "axes_plot_coordinates": [
+        3610.22,
+        1457.48,
+        4501.33,
+        2591.71
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "10.7_1.5",
+      "axes_plot_coordinates": [
+        4736.1,
+        1457.48,
+        5627.22,
+        2591.71
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "11_0.3",
+      "axes_plot_coordinates": [
+        234.78,
+        162.01,
+        1125.9,
+        1296.21
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "11_0.6",
+      "axes_plot_coordinates": [
+        1359.93,
+        162.01,
+        2251.05,
+        1296.21
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "11_0.9",
+      "axes_plot_coordinates": [
+        2485.07,
+        162.01,
+        3376.17,
+        1296.21
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "11_1.2",
+      "axes_plot_coordinates": [
+        3610.22,
+        162.01,
+        4501.33,
+        1296.21
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    },
+    {
+      "run": "11_1.5",
+      "axes_plot_coordinates": [
+        4736.1,
+        162.01,
+        5627.22,
+        1296.21
+      ],
+      "stroke_width": 12,
+      "graph_reading_half_stroke_x_log10_um": 0.0135,
+      "graph_reading_half_stroke_y_pct": 0.116
+    }
+  ],
+  "size_history": [
+    {
+      "panel": "a",
+      "metric": "D43_um",
+      "axes_plot_coordinates": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_y": [
+        0,
+        18
+      ]
+    },
+    {
+      "panel": "b",
+      "metric": "GSD",
+      "axes_plot_coordinates": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_y": [
+        1.2,
+        1.7
+      ]
+    },
+    {
+      "panel": "c",
+      "metric": "D43_um",
+      "axes_plot_coordinates": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_y": [
+        0,
+        18
+      ]
+    },
+    {
+      "panel": "d",
+      "metric": "GSD",
+      "axes_plot_coordinates": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_y": [
+        1.2,
+        1.7
+      ]
+    },
+    {
+      "panel": "e",
+      "metric": "D43_um",
+      "axes_plot_coordinates": [
+        734.35,
+        681.12,
+        4024.28,
+        3332.14
+      ],
+      "axis_y": [
+        0,
+        18
+      ]
+    },
+    {
+      "panel": "f",
+      "metric": "GSD",
+      "axes_plot_coordinates": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_y": [
+        1.2,
+        1.7
+      ]
+    }
+  ],
+  "dissolution": {
+    "Ni": {
+      "pdf_page": 165,
+      "figure_panel": "b",
+      "render_scale_to": 1800,
+      "pixel_anchors_left_right_top_bottom": [
+        750,
+        1155,
+        934,
+        1260
+      ],
+      "x_axis_h": [
+        0,
+        175
+      ],
+      "y_axis_M": [
+        0,
+        0.002
+      ],
+      "manual_center_reading_px": 3,
+      "note": "Center estimates. Earliest markers overlap. Source says eleven samples. Panel a confirms order and overall trend."
+    },
+    "Co": {
+      "pdf_page": 166,
+      "figure_panel": "b",
+      "render_scale_to": 1800,
+      "pixel_anchors_left_right_top_bottom": [
+        752,
+        1144,
+        706,
+        1041
+      ],
+      "x_axis_h": [
+        0,
+        175
+      ],
+      "y_axis_M": [
+        0,
+        0.00012
+      ],
+      "manual_center_reading_px": 3,
+      "note": "Center estimates. Earliest markers overlap. Source says eleven samples. Panel a confirms order and overall trend."
+    }
+  },
+  "B1_spot_checks": {
+    "TM": {
+      "figure": "B.1.1",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        186,
+        465
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        505,
+        247
+      ],
+      "y_anchor_values": [
+        0,
+        1.1
+      ],
+      "graph_reading_h": 0.24,
+      "graph_reading_y": 0.02
+    },
+    "NH3": {
+      "figure": "B.1.2",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        190,
+        468
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        974,
+        718
+      ],
+      "y_anchor_values": [
+        0,
+        1.1
+      ],
+      "graph_reading_h": 0.24,
+      "graph_reading_y": 0.02
+    },
+    "NaOH": {
+      "figure": "B.1.3",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        188,
+        474
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        426,
+        161
+      ],
+      "y_anchor_values": [
+        0,
+        1.1
+      ],
+      "graph_reading_h": 0.23,
+      "graph_reading_y": 0.02
+    },
+    "pH": {
+      "figure": "B.1.5",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        194,
+        477
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        437,
+        175
+      ],
+      "y_anchor_values": [
+        10,
+        11
+      ],
+      "graph_reading_h": 0.23,
+      "graph_reading_y": 0.012
+    },
+    "temperature": {
+      "figure": "B.1.7",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        198,
+        488
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        434,
+        166
+      ],
+      "y_anchor_values": [
+        55,
+        65
+      ],
+      "graph_reading_h": 0.23,
+      "graph_reading_y": 0.15
+    },
+    "agitation": {
+      "figure": "B.1.9",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        247,
+        689
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        750,
+        342
+      ],
+      "y_anchor_values": [
+        995,
+        1005
+      ],
+      "graph_reading_h": 0.15,
+      "graph_reading_y": 0.1
+    },
+    "N2": {
+      "figure": "B.1.10",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        182,
+        472
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        445,
+        177
+      ],
+      "y_anchor_values": [
+        0,
+        120
+      ],
+      "graph_reading_h": 0.23,
+      "graph_reading_y": 2
+    },
+    "redox": {
+      "figure": "B.1.12",
+      "panel": "a",
+      "render_scale_to": 1700,
+      "pixel_x_anchors": [
+        268,
+        626
+      ],
+      "x_anchor_hours": [
+        0,
+        22
+      ],
+      "pixel_y_anchors": [
+        505,
+        173
+      ],
+      "y_anchor_values": [
+        0,
+        -400
+      ],
+      "graph_reading_h": 0.18,
+      "graph_reading_y": 5
+    }
+  },
+  "dispersion_psd": {
+    "a": {
+      "axis_local": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_um": [
+        1,
+        100
+      ],
+      "axis_pct": [
+        0,
+        12
+      ]
+    },
+    "b": {
+      "axis_local": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_um": [
+        1,
+        200
+      ],
+      "axis_pct": [
+        0,
+        10
+      ]
+    },
+    "c": {
+      "axis_local": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_um": [
+        1,
+        200
+      ],
+      "axis_pct": [
+        0,
+        10
+      ]
+    },
+    "d": {
+      "axis_local": [
+        863.38,
+        613.58,
+        4153.4,
+        3264.63
+      ],
+      "axis_um": [
+        1,
+        100
+      ],
+      "axis_pct": [
+        0,
+        12
+      ]
+    }
+  },
+  "terminal_metrics_raster": {
+    "Dv10_um": {
+      "y_anchors_px": [
+        923,
+        659
+      ],
+      "values_um": [
+        0,
+        10
+      ],
+      "render_scale_to": 1800,
+      "reading_allowance_um": 0.2
+    },
+    "Dv50_um": {
+      "y_anchors_px": [
+        923,
+        670
+      ],
+      "values_um": [
+        4,
+        14
+      ],
+      "render_scale_to": 1800,
+      "reading_allowance_um": 0.2
+    },
+    "Dv90_um": {
+      "y_anchors_px": [
+        1357,
+        1027
+      ],
+      "values_um": [
+        8,
+        26
+      ],
+      "render_scale_to": 1800,
+      "reading_allowance_um": 0.2
+    },
+    "D43_um": {
+      "y_anchors_px": [
+        1357,
+        1027
+      ],
+      "values_um": [
+        5,
+        18
+      ],
+      "render_scale_to": 1800,
+      "reading_allowance_um": 0.2
+    }
+  }
+}

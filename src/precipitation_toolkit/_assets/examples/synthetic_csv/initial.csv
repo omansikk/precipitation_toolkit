@@ -1,0 +1,2 @@
+id,run_id,Ni_mol,Mn_mol,Co_mol,Na_mol,sulfate_mol,ammonia_N_mol,liquid_m3,solvent_kg,suspension_m3,source_id,locator,role
+charge,SYN-01,0.016,0.002,0.002,0,0.02,0.24,0.0008,0.8,0.0008,design,manufactured input record,forcing

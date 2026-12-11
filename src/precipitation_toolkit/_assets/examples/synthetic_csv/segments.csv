@@ -1,0 +1,3 @@
+id,run_id,start_hex,stop_hex,pH,temperature_K,Ni_mol_s,Mn_mol_s,Co_mol_s,Na_mol_s,sulfate_mol_s,ammonia_N_mol_s,liquid_m3_s,solvent_kg_s,overflow_m3_s,source_id,locator,role
+feed,SYN-01,0x0.0p+0,0x1.964a000000000p+13,10.4,333.15,8e-06,1e-06,1e-06,2e-05,1e-05,3e-05,2e-08,2e-05,0,design,manufactured input record,forcing
+hold,SYN-01,0x1.964a000000000p+13,0x1.5952000000000p+14,10.4,333.15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,design,manufactured input record,forcing

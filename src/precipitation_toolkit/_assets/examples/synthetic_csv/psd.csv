@@ -1,0 +1,3 @@
+id,measurement_id,left,right,value,source_id,locator,role
+B1,psd-01,4,6,25,sha256:b0bab037e080b8afcc4b40866666ea34e86a07010a02df3df87049e265845969,CSV record ending line 2,measurement
+B2,psd-01,6,12,75,sha256:b0bab037e080b8afcc4b40866666ea34e86a07010a02df3df87049e265845969,CSV record ending line 3,measurement

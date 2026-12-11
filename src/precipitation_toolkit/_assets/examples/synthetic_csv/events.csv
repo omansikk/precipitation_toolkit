@@ -1,0 +1,7 @@
+id,run_id,sample_id,time_hex,time_uncertainty_s,phase,order,draw_m3,source_id,locator,role
+s1:pre_sample,SYN-01,s1,0x1.0d62000000000p+12,,pre_sample,10,,design,manufactured input record,forcing
+s2:pre_sample,SYN-01,s2,0x1.964a000000000p+13,,pre_sample,10,,design,manufactured input record,forcing
+s2:withdrawal,SYN-01,s2,0x1.964a000000000p+13,,withdrawal,20,2.1e-05,design,manufactured input record,forcing
+cutoff:diagnostic_cutoff,SYN-01,cutoff,0x1.964a000000000p+13,,diagnostic_cutoff,30,,design,manufactured input record,forcing
+s2:post_sample,SYN-01,s2,0x1.964a000000000p+13,,post_sample,40,,design,manufactured input record,forcing
+End:end,SYN-01,End,0x1.5952000000000p+14,,end,50,,design,manufactured input record,forcing

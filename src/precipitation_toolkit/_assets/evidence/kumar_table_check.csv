@@ -1,0 +1,4 @@
+test,n_highlighted,highlighted_mean_um,reported_mean_um,highlighted_sample_sd_um,reported_sd_um,nominal_space_time_h
+1,6,12.036666666666667,12.04,1.3057054287497876,1.31,7.1886
+2,6,14.75,16.15,2.9951627668625953,3.0,7.3049
+3,5,12.78,12.78,1.4889593681494466,1.49,8.0279

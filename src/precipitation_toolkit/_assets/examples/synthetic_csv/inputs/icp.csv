@@ -1,0 +1,5 @@
+ID,Element,Result,Unit,Basis,Censor,LOQ,Repeat,Group
+ICP-Ni,Ni,6201.9742307964425,mg/L,liquid,observed,,none,
+ICP-Ni-R,Ni,6201.9742307964425,mg/L,liquid,observed,,technical,ICP-Ni
+ICP-Co,Co,,mol/L,liquid,below_loq,0.02,none,
+ICP-Mn,Mn,,mol/kg,solvent,missing,,none,

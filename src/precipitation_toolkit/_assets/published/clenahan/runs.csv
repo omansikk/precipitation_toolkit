@@ -1,0 +1,16 @@
+id,experiment_id,group_id,batch_id,recipe_id,repeat_type,reactor,regime,clock_origin,ni_fraction,mn_fraction,co_fraction,seed_mass_kg,seed_psd_id,source_id,locator,role
+10.4_0.3,Clenahan-grid,published_grid,,10.4_0.3,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.4_0.3 charge_preserving,assumption
+10.4_0.6,Clenahan-grid,published_grid,,10.4_0.6,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.4_0.6 charge_preserving,assumption
+10.4_0.9,Clenahan-grid,published_grid,,10.4_0.9,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.4_0.9 charge_preserving,assumption
+10.4_1.2,Clenahan-grid,published_grid,,10.4_1.2,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.4_1.2 charge_preserving,assumption
+10.4_1.5,Clenahan-grid,published_grid,,10.4_1.5,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.4_1.5 charge_preserving,assumption
+10.7_0.3,Clenahan-grid,published_grid,,10.7_0.3,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.7_0.3 charge_preserving,assumption
+10.7_0.6,Clenahan-grid,published_grid,,10.7_0.6,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.7_0.6 charge_preserving,assumption
+10.7_0.9,Clenahan-grid,published_grid,,10.7_0.9,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.7_0.9 charge_preserving,assumption
+10.7_1.2,Clenahan-grid,published_grid,,10.7_1.2,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.7_1.2 charge_preserving,assumption
+10.7_1.5,Clenahan-grid,published_grid,,10.7_1.5,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,10.7_1.5 charge_preserving,assumption
+11_0.3,Clenahan-grid,published_grid,,11_0.3,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,11_0.3 charge_preserving,assumption
+11_0.6,Clenahan-grid,published_grid,,11_0.6,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,11_0.6 charge_preserving,assumption
+11_0.9,Clenahan-grid,published_grid,,11_0.9,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,11_0.9 charge_preserving,assumption
+11_1.2,Clenahan-grid,published_grid,,11_1.2,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,11_1.2 charge_preserving,assumption
+11_1.5,Clenahan-grid,published_grid,,11_1.5,unknown,stirred_tank,historical_nominal,feed_start,0.8,0.1,0.1,0,,inputs/clenahan_recipes.csv,11_1.5 charge_preserving,assumption
